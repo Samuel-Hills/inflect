@@ -2885,6 +2885,8 @@ class engine:
 
         # HANDLE FAMILIES OF IRREGULAR PLURALS
 
+        if word.lowered[-5:] == "child" and word.lowered != "brainchild":
+            return f"{word[:-5]}children"
         if word.lowered[-3:] == "man":
             for k, v in pl_sb_U_man_mans_bysize.items():
                 if word.lowered[-k:] in v:
@@ -3387,6 +3389,8 @@ class engine:
 
         # HANDLE FAMILIES OF IRREGULAR PLURALS
 
+        if words.lowered[-8:] == "children":
+            return f"{word[:-8]}child"
         if words.lowered[-4:] == "mans":
             for k, v in si_sb_U_man_mans_bysize.items():
                 if words.lowered[-k:] in v:

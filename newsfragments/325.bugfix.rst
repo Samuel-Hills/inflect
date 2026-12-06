@@ -1,0 +1,2 @@
+Pluralize compounds ending in ``child`` as compounds ending in ``man`` are,
+while retaining the existing regular plural for ``brainchild``.
