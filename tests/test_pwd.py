@@ -710,6 +710,18 @@ class Test:
 
             assert p._sinoun(plur) == sing, f'p._sinoun("{plur}") != "{sing}"'
 
+    def test_pluralize_words_ending_in_z(self):
+        p = inflect.engine()
+        for sing, plur in (
+            ("blitz", "blitzes"),
+            ("waltz", "waltzes"),
+            ("chintz", "chintzes"),
+            ("fez", "fezzes"),
+            ("topaz", "topazes"),
+            ("quiz", "quizzes"),
+        ):
+            assert p._plnoun(sing) == plur
+
         # words where forming singular is ambiguous or not attempted
         for sing, plur in (
             ("son of a gun", "sons of guns"),

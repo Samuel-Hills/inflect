@@ -2988,8 +2988,9 @@ class engine:
                 if word.lowered[-k:] in v:
                     return f"{word}es"
 
-            if word.lowered[-2:-1] != "z":
+            if word.lowered[-2:-1] in "aeiou":
                 return f"{word}zes"
+            return f"{word}es"
 
         if word.lowered[-2:] == "ze":
             for k, v in pl_sb_ze_zes_bysize.items():
