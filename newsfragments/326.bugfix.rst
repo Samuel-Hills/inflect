@@ -1,0 +1,3 @@
+Pluralize words ending in ``z`` with ``-es`` when the preceding letter is a
+consonant, avoiding the doubled ``z`` in forms such as ``blitzes`` and
+``waltzes``.

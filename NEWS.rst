@@ -11,8 +11,6 @@ Features
 Bugfixes
 --------
 
-- Do not double ``z`` when pluralizing words that end in a consonant followed
-  by ``z`` (for example, ``blitz`` becomes ``blitzes``). (#326)
 - Pluralizing a multi-word phrase whose word count changes during inflection (such as when a leading article is dropped) no longer raises an ``IndexError``. ``postprocess`` now restores word-wise capitalization by pairing original and inflected words rather than by index. (#172)
 - ``number_to_words`` now honors a custom ``comma`` separator across the word-spelling, grouped, and threshold code paths rather than only the default ``", "``. (#176)
 - ``ordinal`` now handles negative numbers: it no longer raises a ``TypeError`` on negative integers and returns a suffix based on the last digit (e.g. ``ordinal(-1)`` is ``-1st``). (#192)
