@@ -1,0 +1,2 @@
+Pluralize ``gentleman`` and ``nobleman`` with ``-men`` instead of matching the
+``leman`` exception as a suffix.

@@ -2887,7 +2887,8 @@ class engine:
 
         if word.lowered[-3:] == "man":
             for k, v in pl_sb_U_man_mans_bysize.items():
-                if word.lowered[-k:] in v:
+                suffix = word.lowered[-k:]
+                if suffix in v and (suffix != "leman" or word.lowered == "leman"):
                     return f"{word}s"
             for k, v in pl_sb_U_man_mans_caps_bysize.items():
                 if word[-k:] in v:
